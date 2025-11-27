@@ -6,7 +6,7 @@
 
 ### 👨‍💻 Sobre Mim
 
-Olá! Sou Leandro, um desenvolvedor de Londrina - PR, apaixonado por transformar ideias em soluções digitais. Com uma base sólida de um curso técnico e atualmente aprofundando meus conhecimentos em **Engenharia de Software** no UniSenai, estou sempre em busca de novos desafios e aprendizados no universo da programação.
+Olá! Me chamo Leandro, um desenvolvedor de Londrina - PR, apaixonado por transformar ideias em soluções digitais. Com uma base sólida de um curso técnico e atualmente aprofundando meus conhecimentos em **Engenharia de Software** no UniSenai, estou sempre em busca de novos desafios e aprendizados no universo da programação.
 
 - 🎓 Concluí o curso **Técnico em Desenvolvimento de Sistemas**.
 - 🚀 Atualmente cursando **Engenharia de Software**.
