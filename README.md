@@ -1,50 +1,43 @@
-# Leandro Hideki Tsuchida 👋
+# Leandro Hideki Tsuchida
 
-**`Desenvolvedor FullStack | Estudante de Engenharia de Software`**
+**Desenvolvedor Backend | Engenheiro de IA**
 
----
-
-### 👨‍💻 Sobre Mim
-
-Olá! Me chamo Leandro, um desenvolvedor de Londrina - PR, apaixonado por transformar ideias em soluções digitais. Com uma base sólida de um curso técnico e atualmente aprofundando meus conhecimentos em **Engenharia de Software** no UniSenai, estou sempre em busca de novos desafios e aprendizados no universo da programação.
-
-- 🎓 Concluí o curso **Técnico em Desenvolvimento de Sistemas**.
-- 🚀 Atualmente cursando **Engenharia de Software**.
-- 💡 Focado em criar aplicações web robustas e intuitivas.
-
-### 🌐 Conecte-se comigo
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leandro-hideki-tsuchida-3ab4742a0/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Leleco04)
-[![E-mail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:htwleandro@gmail.com)
+[LinkedIn](https://linkedin.com/in/leandro-hideki-tsuchida) | [E-mail](mailto:leandro_hideki1@hotmail.com)
 
 ---
 
-### 🚀 Tecnologias e Ferramentas
+## Sobre
 
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="45" style="margin: 5px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="45" style="margin: 5px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="45" style="margin: 5px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="45" style="margin: 5px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="45" style="margin: 5px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" width="45" style="margin: 5px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="45" style="margin: 5px;"/>        
-  <br/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" width="45" style="margin: 5px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original-wordmark.svg" width="45" style="margin: 5px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" width="45" style="margin: 5px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" width="45" style="margin: 5px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="45" style="margin: 5px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" width="45" style="margin: 5px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" width="45" style="margin: 5px;"/>      
-</p>
+Desenvolvedor Backend e estudante de Engenharia de Software, atuando como Analista de TI na TCS com foco em sistemas orientados por Inteligência Artificial. Experiência prática no desenvolvimento de APIs e arquiteturas com Python e FastAPI, orquestração de LLMs, pipelines de RAG, agentes especializados, bancos de dados relacionais/vetoriais e automação de processos em nuvem.
 
----
+## Habilidades Técnicas
 
-### 📊 Estatísticas do GitHub
+- **IA & LLMs:** LangChain, LiteLLM, RAG, APIs de LLMs (Claude, GPT, Gemini), GitHub Copilot Agents, Engenharia de Prompts, Embeddings, pgvector, Structured Outputs, Human-in-the-Loop.
+- **Backend:** Python, FastAPI, SQLAlchemy (async), Pydantic v2, Alembic, Java, Spring Boot, REST APIs.
+- **Dados & Infraestrutura:** PostgreSQL, Supabase, MySQL, MongoDB, Docker, Cloudflare, Git.
 
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Leleco04&show_icons=true&theme=radical&include_all_commits=true&locale=pt-br&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Leleco04&layout=compact&langs_count=7&theme=radical&locale=pt-br"/>
-</p>
+## Experiência Profissional
+
+**Analista de Tecnologia da Informação — TCS** *(Nov 2025 – Presente)*
+- Desenvolvimento de sistemas e automação de processos corporativos utilizando LLMs, RAG e agentes especializados com LangChain e GitHub Copilot.
+- Implementação de plataforma multi-modelo com LiteLLM para análise, validação e classificação de documentos, chat operacional, gestão de regras e recuperação de dados, aplicando Structured Outputs, fallback de modelos, políticas de retry/timeout e revisão Human-in-the-Loop.
+
+**Estagiário de TI — TCS** *(Mai 2025 – Nov 2025)*
+- Atuação em desenvolvimento de software e QA em ambiente corporativo, apoiando a validação de aplicações e capacitação técnica em Java e .NET.
+
+## Projetos em Destaque
+
+- **Plataforma SaaS Multi-tenant (Gestão Veterinária):** Backend construído com FastAPI e Supabase/PostgreSQL (Row-Level Security), integração de mensageria via Evolution API (WhatsApp), chatbot com IA e workers de agendamento/notificação com APScheduler.
+- **Assistente Baseado em RAG:** Motor de busca semântica e recuperação aumentada (RAG) com indexação vetorial, embeddings via Gemini e algoritmo de repetição espaçada (SM-2).
+
+## Certificações
+
+- **Anthropic:** Claude Certified Architect – Professional (CCAR-P), Claude Certified Developer – Foundations (CCDV-F), Claude Certified Associate – Foundations (CCAO-F)
+- **Microsoft:** Multi-Agent AI Solutions Expert (AI-500), Agentic AI Business Solutions Architect Expert (AB-100), Azure AI Apps and Agents Developer Associate (AI-103), Azure AI Fundamentals (AI-901), Azure Fundamentals (AZ-900)
+- **GitHub:** Developing in Agentic AI Systems (GH-600), GitHub Copilot (GH-300)
+
+## Formação e Idiomas
+
+- **Engenharia de Software** — UniSENAI Londrina *(2024 – 2028)*
+- **Técnico em Desenvolvimento de Sistemas** — SENAI Londrina *(2023 – 2024)*
+- **Idiomas:** Português (Nativo), Inglês (Avançado - C2)
