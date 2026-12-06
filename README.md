@@ -12,9 +12,9 @@
 
 Olá! Me chamo Leandro, sou de Londrina - PR e atuo no desenvolvimento de arquiteturas **Backend** e soluções baseadas em **Inteligência Artificial**. Com formação técnica em Desenvolvimento de Sistemas e atualmente cursando **Engenharia de Software** no UniSENAI, foco em construir APIs escaláveis, automações inteligentes e sistemas orientados por LLMs e agentes autônomos.
 
-- Atualmente atuando como **Analista de TI na TCS**, desenvolvendo soluções corporativas com IA Generativa, RAG e orquestração de agentes.
+- Atualmente atuando como **Analista de TI**, desenvolvendo soluções corporativas com IA Generativa, RAG e orquestração de agentes.
 - Experiência prática na construção de plataformas multi-modelo (LiteLLM, LangChain), integrações de APIs assíncronas com **Python/FastAPI** e bancos de dados relacionais e vetoriais.
-- Top 3 entre 28 equipes latino-americanas no hackathon de IA **AI Friday**.
+- Top 3 entre 28 equipes latino-americanas no hackathon de IA.
 
 ---
 
