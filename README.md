@@ -56,7 +56,7 @@ Olá! Me chamo Leandro, sou de Londrina - PR e atuo no desenvolvimento de arquit
 
 ### Experiência e Projetos em Destaque
 
-**Analista de Tecnologia da Informação | TCS** *(Nov 2025 – Presente)*
+**Analista de Tecnologia da Informação | ** *(Nov 2025 – Presente)*
 > Desenvolvimento de sistemas e automação de processos com LLMs, RAG e agentes especializados (LangChain e GitHub Copilot). Implementação de plataforma multi-modelo com LiteLLM para análise e classificação de documentos, chat operacional, *Structured Outputs*, políticas de *fallback/retry* e revisão *Human-in-the-Loop*.
 
 **Projetos Principais:**
